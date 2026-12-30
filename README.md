@@ -2,7 +2,7 @@
 
 [Read the project report (PDF)](Pulmo_IA.pdf)
 
-This repository contains the report only. It documents an educational experiment on 184 cases comparing tabular classification (random forest, XGBoost and logistic regression), a small image-only CNN and a multimodal image + tabular CNN. The source code and model artifacts are **not included here**, so the report is not independently executable from this repository. Historical implementation/deployment links are recorded in the PDF, but current availability and ownership of the linked repository have not been established here.
+This repository contains the report only. It documents an educational experiment on 184 cases comparing tabular classification (random forest, XGBoost and logistic regression), a small image-only CNN and a multimodal image + tabular CNN. The source code and model artifacts are **not included here**, so the report is not independently executable from this repository. The PDF references a separate public [historical implementation](https://github.com/NAJIMISanae/cancer-detection-tp), which is accessible at review time. It is not part of this repository, and the historical deployment was not verified. The implementation is subject to the methodological limitations below.
 
 ## What the experiment demonstrates
 
